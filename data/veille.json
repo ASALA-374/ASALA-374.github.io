@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-28T06:03:51+00:00",
+ "updated": "2026-11-29T06:03:52+00:00",
  "source": "CERT-FR (ANSSI), contenus réutilisés sous Licence Ouverte 2.0 (Etalab)",
  "start": "2026-10-01",
- "checked_until": "2026-11-27",
+ "checked_until": "2026-11-28",
  "log": [
-  "Période analysée : 2026-11-27 → 2026-11-28",
+  "Période analysée : 2026-11-28 → 2026-11-29",
   "Alerte : 401 bulletins listés",
   "Avis : 18016 bulletins listés",
-  "11 bulletins détaillés, 11 dans la période",
-  "  2026-11-27 [ 29] CERTFR-2026-AVI-1637 Multiples vulnérabilités dans le noyau Linux de SUSE",
-  "CERT-FR : 1 jour(s) ajouté(s)",
-  "CISA KEV : 1 jour(s) ajouté(s), 28 jours avec des ajouts depuis le 2026-10-01",
+  "Rattrapage à partir de CERTFR-2026-AVI-0",
+  "0 bulletins détaillés, 0 dans la période",
+  "CERT-FR : 0 jour(s) ajouté(s)",
+  "CISA KEV : 0 jour(s) ajouté(s), 28 jours avec des ajouts depuis le 2026-10-01",
   "Avis CISA : 0 jour(s) ajouté(s)"
  ],
  "entries": [
