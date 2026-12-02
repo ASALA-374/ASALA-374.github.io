@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-01T07:24:08+00:00",
+ "updated": "2026-12-02T07:25:03+00:00",
  "source": "CERT-FR (ANSSI), contenus réutilisés sous Licence Ouverte 2.0 (Etalab)",
  "start": "2026-10-01",
- "checked_until": "2026-11-30",
+ "checked_until": "2026-12-01",
  "log": [
-  "Période analysée : 2026-11-30 → 2026-12-01",
+  "Période analysée : 2026-12-01 → 2026-12-02",
   "Alerte : 401 bulletins listés",
-  "Avis : 18022 bulletins listés",
-  "6 bulletins détaillés, 6 dans la période",
-  "  2026-11-30 [ 24] CERTFR-2026-AVI-1645 Multiples vulnérabilités dans Apache Struts",
+  "Avis : 18027 bulletins listés",
+  "6 bulletins détaillés, 5 dans la période",
+  "  2026-12-01 [ 21] CERTFR-2026-AVI-1651 Multiples vulnérabilités dans Citrix XenServer",
   "CERT-FR : 1 jour(s) ajouté(s)",
-  "CISA KEV : 1 jour(s) ajouté(s), 29 jours avec des ajouts depuis le 2026-10-01",
+  "CISA KEV : 0 jour(s) ajouté(s), 29 jours avec des ajouts depuis le 2026-10-01",
   "Avis CISA : 0 jour(s) ajouté(s)"
  ],
  "entries": [
+  {
+   "date": "2026-12-01",
+   "ref": "CERTFR-2026-AVI-1651",
+   "kind": "Avis",
+   "title": "Multiples vulnérabilités dans Citrix XenServer",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
+   "intro": [
+    {
+     "t": "p",
+     "x": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité."
+    }
+   ],
+   "risks": [
+    "Contournement de la politique de sécurité",
+    "Élévation de privilèges"
+   ],
+   "systems": [
+    "Citrix XenServer version 9 sans le dernier correctif de sécurité",
+    "Citrix XenServer version 8.4 sans le dernier correctif de sécurité"
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "x": "Solutions"
+    },
+    {
+     "t": "p",
+     "x": "Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation)."
+    }
+   ],
+   "cves": [
+    "CVE-2026-137709",
+    "CVE-2026-119782",
+    "CVE-2026-119781"
+   ],
+   "revisions": [
+    {
+     "date": "2026-12-01",
+     "x": "Version initiale"
+    }
+   ],
+   "source": "CERT-FR",
+   "lang": "fr",
+   "credit": "CERT-FR (ANSSI), bulletin CERTFR-2026-AVI-1651. Contenu réutilisé sous Licence Ouverte 2.0 (Etalab).",
+   "tags": [
+    "Sécurité",
+    "Réseau",
+    "Système"
+   ],
+   "score": 21,
+   "candidates": 5
+  },
   {
    "date": "2026-11-30",
    "ref": "KEV-2026-11-30",
