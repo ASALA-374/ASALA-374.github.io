@@ -1,19 +1,90 @@
 {
- "updated": "2026-12-02T07:25:03+00:00",
+ "updated": "2026-12-03T07:30:49+00:00",
  "source": "CERT-FR (ANSSI), contenus réutilisés sous Licence Ouverte 2.0 (Etalab)",
  "start": "2026-10-01",
- "checked_until": "2026-12-01",
+ "checked_until": "2026-12-02",
  "log": [
-  "Période analysée : 2026-12-01 → 2026-12-02",
-  "Alerte : 401 bulletins listés",
-  "Avis : 18027 bulletins listés",
-  "6 bulletins détaillés, 5 dans la période",
-  "  2026-12-01 [ 21] CERTFR-2026-AVI-1651 Multiples vulnérabilités dans Citrix XenServer",
+  "Période analysée : 2026-12-02 → 2026-12-03",
+  "Alerte : 402 bulletins listés",
+  "Avis : 18034 bulletins listés",
+  "8 bulletins détaillés, 8 dans la période",
+  "  2026-12-02 [ 65] CERTFR-2026-ALE-018 Multiples vulnérabilités dans Mitel MiCollab",
   "CERT-FR : 1 jour(s) ajouté(s)",
   "CISA KEV : 0 jour(s) ajouté(s), 29 jours avec des ajouts depuis le 2026-10-01",
   "Avis CISA : 0 jour(s) ajouté(s)"
  ],
  "entries": [
+  {
+   "date": "2026-12-02",
+   "ref": "CERTFR-2026-ALE-018",
+   "kind": "Alerte",
+   "title": "Multiples vulnérabilités dans Mitel MiCollab",
+   "summary": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'équipement. La vulnérabilité…",
+   "intro": [
+    {
+     "t": "p",
+     "x": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'équipement. La vulnérabilité CVE-2026-133303 est une vulnérabilité de type injection XML permettant à un attaquant non authentifié de provoquer atteinte à la confidentialité, à l'intégrité et un déni de service à distance. La vulnérabilité CVE-2026-133311 permet à un attaquant non authentifié de provoquer une atteinte à la confidentialité en contournant la politique de sécurité. La vulnérabilité CVE-2026-133323 permet à un attaquant non authentifié d'exécuter du code arbitraire à distance. La vulnérabilité CVE-2026-133324 permet à un attaquant non authentifié de contourner l'authentification. Le CERT-FR a connaissance de plusieurs compromissions dans lesquelles ces vulnérabilités ont été exploitées."
+    }
+   ],
+   "risks": [
+    "Déni de service à distance",
+    "Exécution de code arbitraire à distance",
+    "Atteinte à l'intégrité des données",
+    "Contournement de la politique de sécurité",
+    "Atteinte à la confidentialité des données"
+   ],
+   "systems": [
+    "MiCollab versions antérieures à 10.3.0.18"
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "x": "Recherches de compromission"
+    },
+    {
+     "t": "p",
+     "x": "Le CERT-FR recommande de rechercher ces indicateurs de compromission :  204[.]76[.]203[.]204  204-76-203-204[.]sslip[.]io  hxxps://204[.]76[.]203[.]204/  hxxps://204-76-203-204[.]sslip[.]io/  /var/lib/.cache/.sysd  8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d  9a8e9d587b570d4074f1c8317b163aa8d0c566efd88f294d9d85bc7776352a28  C:\\Windows\\Temp\\i.exe  C:\\Windows\\Temp\\agent.bat  C:\\Windows\\Temp\\m8.bat  C:\\Windows\\Temp\\c.bat  C:\\Windows\\Temp\\o.txt  C:\\Windows\\Temp\\lsass.dmp  C:\\Windows\\Temp\\sec.hiv"
+    },
+    {
+     "t": "h",
+     "x": "Mesure de contournement provisoire"
+    },
+    {
+     "t": "p",
+     "x": "L'éditeur recommande de limiter l'accès au composant Audio, Web and Video Conferencing [1]."
+    },
+    {
+     "t": "h",
+     "x": "Solutions"
+    },
+    {
+     "t": "p",
+     "x": "Se référer à la base de connaissance Mitel KB000129195 pour l'obtention des correctifs [1]. L'obtention de l'accès à la base de connaissance se fait en contactant le partenaire agréé Mitel."
+    }
+   ],
+   "cves": [
+    "CVE-2026-133311",
+    "CVE-2026-133275",
+    "CVE-2026-133324",
+    "CVE-2026-133323",
+    "CVE-2026-133303"
+   ],
+   "revisions": [
+    {
+     "date": "2026-12-02",
+     "x": "Version initiale"
+    }
+   ],
+   "source": "CERT-FR",
+   "lang": "fr",
+   "credit": "CERT-FR (ANSSI), bulletin CERTFR-2026-ALE-018. Contenu réutilisé sous Licence Ouverte 2.0 (Etalab).",
+   "tags": [
+    "Sécurité",
+    "Système"
+   ],
+   "score": 65,
+   "candidates": 8
+  },
   {
    "date": "2026-12-01",
    "ref": "CERTFR-2026-AVI-1651",
