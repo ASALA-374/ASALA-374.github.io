@@ -1,19 +1,170 @@
 {
- "updated": "2026-12-03T07:30:49+00:00",
+ "updated": "2026-12-04T06:07:59+00:00",
  "source": "CERT-FR (ANSSI), contenus réutilisés sous Licence Ouverte 2.0 (Etalab)",
  "start": "2026-10-01",
- "checked_until": "2026-12-02",
+ "checked_until": "2026-12-03",
  "log": [
-  "Période analysée : 2026-12-02 → 2026-12-03",
+  "Période analysée : 2026-12-03 → 2026-12-04",
   "Alerte : 402 bulletins listés",
-  "Avis : 18034 bulletins listés",
-  "8 bulletins détaillés, 8 dans la période",
-  "  2026-12-02 [ 65] CERTFR-2026-ALE-018 Multiples vulnérabilités dans Mitel MiCollab",
+  "Avis : 18043 bulletins listés",
+  "10 bulletins détaillés, 9 dans la période",
+  "  2026-12-03 [ 22] CERTFR-2026-AVI-1663 Multiples vulnérabilités dans Tenable Enclave Security",
   "CERT-FR : 1 jour(s) ajouté(s)",
-  "CISA KEV : 0 jour(s) ajouté(s), 29 jours avec des ajouts depuis le 2026-10-01",
+  "CISA KEV : 1 jour(s) ajouté(s), 30 jours avec des ajouts depuis le 2026-10-01",
   "Avis CISA : 0 jour(s) ajouté(s)"
  ],
  "entries": [
+  {
+   "date": "2026-12-03",
+   "ref": "KEV-2026-12-03",
+   "kind": "Catalogue KEV",
+   "source": "CISA",
+   "lang": "en",
+   "title": "Faille activement exploitée dans Acronis Acronis Backup",
+   "summary": "La CISA a ajouté 1 vulnérabilité activement exploitée à son catalogue KEV : Acronis Acronis Backup (CVE-2026-87887).",
+   "intro": [
+    {
+     "t": "p",
+     "x": "Le catalogue KEV (Known Exploited Vulnerabilities) de la CISA recense les vulnérabilités dont l'exploitation par des attaquants est confirmée. Les agences fédérales américaines doivent les corriger avant la date limite indiquée ; c'est une référence mondiale pour prioriser les correctifs."
+    },
+    {
+     "t": "h",
+     "x": "CVE-2026-87887 : Acronis Acronis Backup"
+    },
+    {
+     "t": "p",
+     "x": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+     "l": "en"
+    },
+    {
+     "t": "p",
+     "x": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+     "l": "en"
+    },
+    {
+     "t": "li",
+     "x": "Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+     "t": "li",
+     "x": "Date limite de correction (agences fédérales américaines) : 17 décembre 2026"
+    },
+    {
+     "t": "li",
+     "x": "Utilisée dans des campagnes de rançongiciel : non connue à ce jour"
+    }
+   ],
+   "blocks": [],
+   "risks": [
+    "Exploitation active confirmée"
+   ],
+   "systems": [
+    "Acronis Acronis Backup"
+   ],
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "revisions": [],
+   "credit": "CISA (Cybersecurity and Infrastructure Security Agency, États-Unis). Œuvre du gouvernement américain, domaine public. Catalogue Known Exploited Vulnerabilities.",
+   "score": 35,
+   "tags": [
+    "Sécurité"
+   ],
+   "candidates": 1
+  },
+  {
+   "date": "2026-12-03",
+   "ref": "CERTFR-2026-AVI-1663",
+   "kind": "Avis",
+   "title": "Multiples vulnérabilités dans Tenable Enclave Security",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "intro": [
+    {
+     "t": "p",
+     "x": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+    }
+   ],
+   "risks": [
+    "Exécution de code arbitraire à distance",
+    "Atteinte à l'intégrité des données",
+    "Injection SQL (SQLi)",
+    "Déni de service",
+    "Contournement de la politique de sécurité",
+    "Atteinte à la confidentialité des données"
+   ],
+   "systems": [
+    "Tenable Enclave Security versions 1.8.x antérieures à 1.8.2",
+    "Tenable Enclave Security versions 1.10.x antérieures à 1.10.0",
+    "Tenable Enclave Security versions 1.9.x antérieures à 1.9.2",
+    "Tenable Enclave Security versions 1.7.x antérieures à 1.7.1"
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "x": "Solutions"
+    },
+    {
+     "t": "p",
+     "x": "Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation)."
+    }
+   ],
+   "cves": [
+    "CVE-2026-131884",
+    "CVE-2026-131882",
+    "CVE-2025-66199",
+    "CVE-2026-131896",
+    "CVE-2026-56862",
+    "CVE-2026-94265",
+    "CVE-2026-97032",
+    "CVE-2026-42507",
+    "CVE-2026-33818",
+    "CVE-2026-39830",
+    "CVE-2026-80255",
+    "CVE-2026-34180",
+    "CVE-2026-131898",
+    "CVE-2026-78660",
+    "CVE-2026-75806",
+    "CVE-2026-77696",
+    "CVE-2026-42766",
+    "CVE-2026-131888",
+    "CVE-2026-71324",
+    "CVE-2026-9076",
+    "CVE-2026-87863",
+    "CVE-2026-42508",
+    "CVE-2026-13608",
+    "CVE-2025-15469",
+    "CVE-2026-63209",
+    "CVE-2026-34181",
+    "CVE-2026-35189",
+    "CVE-2026-107928",
+    "CVE-2026-88009",
+    "CVE-2026-42770",
+    "CVE-2026-91776",
+    "CVE-2026-86414",
+    "CVE-2026-82208",
+    "CVE-2026-8926",
+    "CVE-2026-84784",
+    "CVE-2026-11352",
+    "CVE-2025-69419",
+    "CVE-2026-131895",
+    "CVE-2026-33814",
+    "CVE-2026-63074"
+   ],
+   "revisions": [
+    {
+     "date": "2026-12-03",
+     "x": "Version initiale"
+    }
+   ],
+   "source": "CERT-FR",
+   "lang": "fr",
+   "credit": "CERT-FR (ANSSI), bulletin CERTFR-2026-AVI-1663. Contenu réutilisé sous Licence Ouverte 2.0 (Etalab).",
+   "tags": [
+    "Sécurité"
+   ],
+   "score": 22,
+   "candidates": 9
+  },
   {
    "date": "2026-12-02",
    "ref": "CERTFR-2026-ALE-018",
