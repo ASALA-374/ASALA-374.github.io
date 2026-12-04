@@ -235,7 +235,7 @@
     trailer.hidden = false;
     document.body.style.overflow = "hidden";
     const cards = $$(".tr-card", trailer), flash = $(".tr-flash", trailer), bar = $(".tr-progress i", trailer);
-    const holds = [650, 420, 650, 650, 850, 950];
+    const holds = [1000, 750, 1250];
     const totalT = 400 + holds.reduce((a, b) => a + b + 340, 0) + 650;
     bar.animate([{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], { duration: totalT, easing: "linear", fill: "forwards" });
     let stopped = false;
