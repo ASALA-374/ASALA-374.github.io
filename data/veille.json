@@ -1,19 +1,249 @@
 {
- "updated": "2026-12-04T06:07:59+00:00",
+ "updated": "2026-12-05T06:06:03+00:00",
  "source": "CERT-FR (ANSSI), contenus réutilisés sous Licence Ouverte 2.0 (Etalab)",
  "start": "2026-10-01",
- "checked_until": "2026-12-03",
+ "checked_until": "2026-12-04",
  "log": [
-  "Période analysée : 2026-12-03 → 2026-12-04",
+  "Période analysée : 2026-12-04 → 2026-12-05",
   "Alerte : 402 bulletins listés",
-  "Avis : 18043 bulletins listés",
-  "10 bulletins détaillés, 9 dans la période",
-  "  2026-12-03 [ 22] CERTFR-2026-AVI-1663 Multiples vulnérabilités dans Tenable Enclave Security",
+  "Avis : 18055 bulletins listés",
+  "12 bulletins détaillés, 12 dans la période",
+  "  2026-12-04 [ 32] CERTFR-2026-AVI-1680 Multiples vulnérabilités dans les produits IBM",
   "CERT-FR : 1 jour(s) ajouté(s)",
-  "CISA KEV : 1 jour(s) ajouté(s), 30 jours avec des ajouts depuis le 2026-10-01",
+  "CISA KEV : 1 jour(s) ajouté(s), 31 jours avec des ajouts depuis le 2026-10-01",
   "Avis CISA : 0 jour(s) ajouté(s)"
  ],
  "entries": [
+  {
+   "date": "2026-12-04",
+   "ref": "KEV-2026-12-04",
+   "kind": "Catalogue KEV",
+   "source": "CISA",
+   "lang": "en",
+   "title": "3 failles activement exploitées : Microsoft, Ping Identity",
+   "summary": "La CISA a ajouté 3 vulnérabilités activement exploitées à son catalogue KEV : Microsoft Azure API Management (APIM) (CVE-2026-139934) ; Ping Identity PingIDM (CVE-2026-80325) ; Ping Identity PingIDM (CVE-2026-80326).",
+   "intro": [
+    {
+     "t": "p",
+     "x": "Le catalogue KEV (Known Exploited Vulnerabilities) de la CISA recense les vulnérabilités dont l'exploitation par des attaquants est confirmée. Les agences fédérales américaines doivent les corriger avant la date limite indiquée ; c'est une référence mondiale pour prioriser les correctifs."
+    },
+    {
+     "t": "h",
+     "x": "CVE-2026-139934 : Microsoft Azure API Management (APIM)"
+    },
+    {
+     "t": "p",
+     "x": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+     "l": "en"
+    },
+    {
+     "t": "p",
+     "x": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+     "l": "en"
+    },
+    {
+     "t": "li",
+     "x": "Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+     "t": "li",
+     "x": "Date limite de correction (agences fédérales américaines) : 7 décembre 2026"
+    },
+    {
+     "t": "li",
+     "x": "Utilisée dans des campagnes de rançongiciel : non connue à ce jour"
+    },
+    {
+     "t": "h",
+     "x": "CVE-2026-80325 : Ping Identity PingIDM"
+    },
+    {
+     "t": "p",
+     "x": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+     "l": "en"
+    },
+    {
+     "t": "p",
+     "x": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+     "l": "en"
+    },
+    {
+     "t": "li",
+     "x": "Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+     "t": "li",
+     "x": "Date limite de correction (agences fédérales américaines) : 7 décembre 2026"
+    },
+    {
+     "t": "li",
+     "x": "Utilisée dans des campagnes de rançongiciel : non connue à ce jour"
+    },
+    {
+     "t": "h",
+     "x": "CVE-2026-80326 : Ping Identity PingIDM"
+    },
+    {
+     "t": "p",
+     "x": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+     "l": "en"
+    },
+    {
+     "t": "p",
+     "x": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+     "l": "en"
+    },
+    {
+     "t": "li",
+     "x": "Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+     "t": "li",
+     "x": "Date limite de correction (agences fédérales américaines) : 7 décembre 2026"
+    },
+    {
+     "t": "li",
+     "x": "Utilisée dans des campagnes de rançongiciel : non connue à ce jour"
+    }
+   ],
+   "blocks": [],
+   "risks": [
+    "Exploitation active confirmée"
+   ],
+   "systems": [
+    "Microsoft Azure API Management (APIM)",
+    "Ping Identity PingIDM"
+   ],
+   "cves": [
+    "CVE-2026-139934",
+    "CVE-2026-80325",
+    "CVE-2026-80326"
+   ],
+   "revisions": [],
+   "credit": "CISA (Cybersecurity and Infrastructure Security Agency, États-Unis). Œuvre du gouvernement américain, domaine public. Catalogue Known Exploited Vulnerabilities.",
+   "score": 41,
+   "tags": [
+    "Sécurité",
+    "Système"
+   ],
+   "candidates": 3
+  },
+  {
+   "date": "2026-12-04",
+   "ref": "CERTFR-2026-AVI-1680",
+   "kind": "Avis",
+   "title": "Multiples vulnérabilités dans les produits IBM",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "intro": [
+    {
+     "t": "p",
+     "x": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+    }
+   ],
+   "risks": [
+    "Déni de service à distance",
+    "Exécution de code arbitraire à distance",
+    "Atteinte à l'intégrité des données",
+    "Falsification de requêtes côté serveur (SSRF)",
+    "Contournement de la politique de sécurité",
+    "Atteinte à la confidentialité des données",
+    "Élévation de privilèges"
+   ],
+   "systems": [
+    "Copy Services Manager versions antérieures à 6.3.19",
+    "MQ versions 9.3 LTS antérieures à 9.3.0.43",
+    "Db2 versions 7.5 sans le dernier correctif de sécurité",
+    "WebSphere Service Registry and Repository (aucune action utilisateur n'est requise)",
+    "Db2 versions 7.6 sans le dernier correctif de sécurité",
+    "Db2 Query Management Facility versions 13.1.4 sans le dernier correctif de sécurité",
+    "Cognos Analytics Cartridge versions antérieures à 5.4.0 Patch 10",
+    "WebSphere Application Server versions 9.0 sans le dernier correctif de sécurité",
+    "AIX versions 7.3.x sans le dernier correctif de sécurité",
+    "MQ versions 10.0 LTS antérieures à 10.0.0.6",
+    "Tivoli System Automation Application Manager 4.1 sans le dernier correctif de sécurité",
+    "VIOS versions 4.1.x sans le dernier correctif de sécurité",
+    "SPSS Collaboration and Deployment Services versions 9.0.0.0 sans le dernier correctif de sécurité",
+    "Db2 versions 7.4 sans le dernier correctif de sécurité",
+    "WebSphere Application Server - Liberty sans le dernier correctif de sécurité",
+    "Sterling Control Center versions 6.4.x antérieures à Fix Central - 6.4.3.0 iFix02",
+    "SPSS Analytic Server versions 4.x sans le dernier correctif de sécurité",
+    "MQ versions 9.4 LTS antérieures à 9.4.0.30",
+    "SPSS Analytic Server versions 3.x sans le dernier correctif de sécurité",
+    "SPSS Collaboration and Deployment Services versions 8.4.x sans le dernier correctif de sécurité",
+    "Sterling Control Center versions 6.3.x antérieures à Fix Central - 6.3.1.0 iFix14",
+    "WebSphere Service Registry and Repository Studio versions antérieures à 8.5.6.3IJ60930",
+    "WebSphere eXtreme Scale versions 8.6.1.x sans le dernier correctif de sécurité",
+    "InfoSphere Information Server versions 11.7.x sans le dernier correctif de sécurité",
+    "WebSphere Application Server versions 8.5 sans le dernier correctif de sécurité"
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "x": "Solutions"
+    },
+    {
+     "t": "p",
+     "x": "Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation)."
+    }
+   ],
+   "cves": [
+    "CVE-2026-91333",
+    "CVE-2026-91335",
+    "CVE-2026-91403",
+    "CVE-2026-108039",
+    "CVE-2026-59871",
+    "CVE-2026-126923",
+    "CVE-2026-107937",
+    "CVE-2026-93909",
+    "CVE-2026-50645",
+    "CVE-2026-14532",
+    "CVE-2026-91382",
+    "CVE-2026-118955",
+    "CVE-2026-126931",
+    "CVE-2026-77696",
+    "CVE-2026-15328",
+    "CVE-2026-83380",
+    "CVE-2026-91394",
+    "CVE-2026-54514",
+    "CVE-2026-35189",
+    "CVE-2026-9171",
+    "CVE-2026-17615",
+    "CVE-2026-91334",
+    "CVE-2026-103499",
+    "CVE-2026-91418",
+    "CVE-2026-119106",
+    "CVE-2026-63074",
+    "CVE-2026-91487",
+    "CVE-2026-93879",
+    "CVE-2026-84375",
+    "CVE-2026-83374",
+    "CVE-2026-53655",
+    "CVE-2026-121839",
+    "CVE-2026-18508",
+    "CVE-2026-93905",
+    "CVE-2026-119604",
+    "CVE-2026-91332",
+    "CVE-2026-54516",
+    "CVE-2026-68536",
+    "CVE-2026-54515",
+    "CVE-2026-93895"
+   ],
+   "revisions": [
+    {
+     "date": "2026-12-04",
+     "x": "Version initiale"
+    }
+   ],
+   "source": "CERT-FR",
+   "lang": "fr",
+   "credit": "CERT-FR (ANSSI), bulletin CERTFR-2026-AVI-1680. Contenu réutilisé sous Licence Ouverte 2.0 (Etalab).",
+   "tags": [
+    "Sécurité",
+    "Système"
+   ],
+   "score": 32,
+   "candidates": 12
+  },
   {
    "date": "2026-12-03",
    "ref": "KEV-2026-12-03",
